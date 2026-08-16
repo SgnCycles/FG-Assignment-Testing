@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --font-audiowide: var(--font-audiowide);
+  --font-orbitron: var(--font-orbitron);
+  --color-heading: #72FAFC;
+  --color-text: #F6B906;
+  --color-background-button: #050D1A;
+  --color-background-button-border: #D3D16A;
+  --color-buttons: #FEFEFB;
+  --color-background-button-hover: #D3D16A;
+  --color-buttons-hover: #050D1A;
+  --color-background-scoreboard: rgba(5,13,26, 0.8);
+  --color-border-scoreboard: rgba(15,46,64, 0.8);
+}
+
+.corner-shape {
+  corner-shape: bevel notch bevel notch;
+}
