@@ -31,28 +31,4 @@ After the timer runs out the game ends and the result of total clicks, fastest r
 │   ├── Tablo.test.tsx
 │   ├── Target.test.tsx
 │   └── Timer.test.tsx
-├── app
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-├── components
-│   ├── FinalScore
-│   ├── Footer
-│   ├── Game
-│   ├── GameArea
-│   ├── GameEnd
-│   ├── GamePlay
-│   ├── Header
-│   ├── HomeScreen
-│   ├── Rules
-│   ├── Tablo
-│   ├── Target
-│   ├── Timer
-│   └── ActionButton
-├── data
-├── public
-│   ├── background.jpg
-│   ├── rob.png
-│   └── rob_favicon.png
-└── types
 ```
