@@ -1,17 +1,24 @@
 @import "tailwindcss";
 
+* {
+  box-sizing: border-box;
+}
+
 @theme {
   --font-audiowide: var(--font-audiowide);
   --font-orbitron: var(--font-orbitron);
+
   --color-heading: #72FAFC;
   --color-text: #F6B906;
-  --color-background-button: #050D1A;
-  --color-background-button-border: #D3D16A;
-  --color-buttons: #FEFEFB;
-  --color-background-button-hover: #D3D16A;
-  --color-buttons-hover: #050D1A;
-  --color-background-scoreboard: rgba(5,13,26, 0.8);
-  --color-border-scoreboard: rgba(15,46,64, 0.8);
+
+  --color-btn-bg: #050D1A;
+  --color-btn-bg-hover: #D3D16A;
+  --color-btn-border: #D3D16A;
+  --color-btn-text: #FEFEFB;
+  --color-btn-text-hover: #050D1A;
+
+  --color-panel-bg: rgba(5, 13, 26, 0.8);
+  --color-panel-border: rgba(15, 46, 64, 0.8);
 }
 
 .corner-shape {
